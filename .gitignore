@@ -1,0 +1,8 @@
+.snakemake/
+*.tar.gz
+*.log
+*.eps
+data/
+results/alignments/
+__pycache__/
+*.pyc

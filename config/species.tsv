@@ -1,0 +1,5 @@
+species_name	ensembl_species	lifespan_category	notes
+Homo_sapiens	homo_sapiens	long	reference
+Mus_musculus	mus_musculus	short	model rodent
+Rattus_norvegicus	rattus_norvegicus	short	model rodent
+Balaenoptera_musculus	balaenoptera_musculus	long	large long-lived mammal
